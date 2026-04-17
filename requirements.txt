@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+pydantic
+pydantic-settings
+email-validator
+pymongo
+ollama
+passlib
+PyJWT
+redis

@@ -1,0 +1,11 @@
+services:
+  app:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      - MONGODB_URI=mongodb://host.docker.internal:27017
+      - REDIS_URL=redis://host.docker.internal:6379/0
+      - OLLAMA_BASE_URL=http://host.docker.internal:11434 
+
+    restart: unless-stopped
